@@ -1,0 +1,38 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#7C3AED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4F46E5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F3F4F6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="url(#bgGradient)"/>
+  
+  <!-- Shield Icon -->
+  <path d="M256 64L192 96V176C192 240 256 320 256 320S320 240 320 176V96L256 64Z" 
+        fill="url(#iconGradient)" 
+        stroke="#FFFFFF" 
+        stroke-width="8" 
+        stroke-linejoin="round"/>
+  
+  <!-- Checkmark -->
+  <path d="M208 176L240 208L304 144" 
+        fill="none" 
+        stroke="#4F46E5" 
+        stroke-width="12" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+  
+  <!-- Document -->
+  <rect x="200" y="240" width="112" height="80" rx="8" fill="url(#iconGradient)" stroke="#FFFFFF" stroke-width="4"/>
+  <rect x="220" y="260" width="72" height="4" rx="2" fill="#4F46E5"/>
+  <rect x="220" y="272" width="56" height="4" rx="2" fill="#4F46E5"/>
+  <rect x="220" y="284" width="64" height="4" rx="2" fill="#4F46E5"/>
+  <rect x="220" y="296" width="48" height="4" rx="2" fill="#4F46E5"/>
+</svg>

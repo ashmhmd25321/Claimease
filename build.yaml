@@ -1,0 +1,11 @@
+targets:
+  $default:
+    builders:
+      hive_generator:
+        generate_for:
+          - lib/models/claim_model.dart
+        options:
+          # Optional: customize the generated code
+          class_name: ClaimModel
+          adapter_name: ClaimModelAdapter
+
